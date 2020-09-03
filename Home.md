@@ -1,0 +1,10 @@
+Welcome to the curriculum wiki!
+# Branch  
+**학년별 브랜치**  - 해당 학년의 코드내용 수정
+- 1st_grade  
+- 2nd_grade  
+- 3rd_grade  
+- 4th_grade  
+
+**master**  
+**gh-pages**  

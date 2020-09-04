@@ -1,5 +1,5 @@
-Welcome to the curriculum wiki!
 # Branch  
+## 학년별 브랜치 -> master -> gh-pages  
 **학년별 브랜치**  - 해당 학년의 코드내용 수정
 - 1st_grade  
 - 2nd_grade  

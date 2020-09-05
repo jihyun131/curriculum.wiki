@@ -172,3 +172,9 @@ Web-skills 프로젝트를 바탕으로 대학교의 CS 프로그램으로 만�
 
 > 컴퓨터논리 및 논술
 </details>
+
+# Developers 
+
+[윤정](https://github.com/younjeong99)  
+[강다현](https://github.com/DahyeonKang)  
+[손지현](https://github.com/jihyun131)  

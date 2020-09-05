@@ -8,3 +8,7 @@
 
 **master**  
 **gh-pages**  
+
+# Intoduction
+
+[링크](https://github.com/jihyun131/curriculum/wiki/Introduction)
